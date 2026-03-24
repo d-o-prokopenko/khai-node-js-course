@@ -1,0 +1,13 @@
+{
+  "version": "5",
+  "dialect": "pg",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1774367236952,
+      "tag": "0000_chunky_skullbuster",
+      "breakpoints": true
+    }
+  ]
+}
